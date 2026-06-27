@@ -1,0 +1,8 @@
+transformers>=4.40.0
+datasets>=2.19.0
+evaluate>=0.4.0
+scikit-learn
+torch
+pandas
+numpy
+accelerate>=0.30.0
